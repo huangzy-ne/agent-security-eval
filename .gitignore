@@ -1,0 +1,9 @@
+# API 密钥，绝不提交
+secret_key.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 运行生成的结果文件（运行脚本会自动重新生成）
+results.json
